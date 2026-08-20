@@ -9,7 +9,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
 [![Chart.js](https://img.shields.io/badge/Chart.js-4-FF6384?style=for-the-badge&logo=chart.js&logoColor=white)](https://www.chartjs.org)
 
-[Live Demo](#) &nbsp;|&nbsp; [Report Bug](https://github.com/akajdid-mostafa/bizpanel/issues) &nbsp;|&nbsp; [Request Feature](https://github.com/akajdid-mostafa/bizpanel/issues)
+[Live Demo](https://bizpaneel.netlify.app) &nbsp;|&nbsp; [Report Bug](https://github.com/akajdid-mostafa/bizpanel/issues) &nbsp;|&nbsp; [Request Feature](https://github.com/akajdid-mostafa/bizpanel/issues)
 
 </div>
 
